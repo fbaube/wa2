@@ -3,6 +3,9 @@ cp wit/componentWoutClimport_wit wit/component.wit
 ls -d internal/*/*
 # echo Now NOT using wit import...
 #
+# This creates the internal/ directory with all the generated
+# Go bindings for the interfaces.
+#
 # wit-bindgen-go generate - generate Go bindings from from WIT 
 # OPTIONS:
 # --world value, -w value  WIT world to generate, else generate the first world
